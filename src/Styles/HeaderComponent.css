@@ -1,0 +1,52 @@
+:root {
+     --Header-bg: #644c79;
+}
+
+.header {
+  background-color: var(--Header-bg);
+  padding: 15px 20px;
+  display: flex;
+  justify-content: center; /* logo centrato */
+  align-items: center;
+}
+
+.header-content {
+  max-width: 1200px;
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.header-logo {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* DEKTOP */
+@media (min-width: 769px){
+
+    .header-content{
+        width: 70%;
+    }
+}
+
+/* TABLET */
+@media (min-width: 426px) and (max-width: 768px) {
+  .header {
+    padding: 8px 15px;
+  }
+
+  .header-logo {
+    height: 30px;
+  }
+
+}
+
+/* SPHONE*/
+@media (max-width: 425px) {
+  .header-logo {
+    height: 25px;
+  }
+
+}

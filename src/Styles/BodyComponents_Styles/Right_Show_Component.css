@@ -1,0 +1,138 @@
+:root {
+  --right-bg: #F4F4F4;
+}
+
+.rightcard-wrapper {
+  background-color: var(--right-bg);
+  padding: 1rem;
+  display: flex;
+  justify-content: center; 
+}
+
+.right-card {
+  background: #fff;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Table */
+.right-table {
+  width: 100%;
+   border-collapse: separate; 
+  border-spacing: 0 10px;
+}
+
+
+.right-table thead {
+  background: #f9fafb;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+
+.right-table th {
+  text-align: left;
+  padding: 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #1e3a8a;
+}
+
+.right-table td {
+  padding: 0.75rem;
+  font-size: 0.875rem;
+  color: #374151;
+  background: #fff; /* sfondo bianco per le celle */
+  border-bottom: 2px solid #22ace3;
+ 
+}
+
+
+/* Status icons */
+.status-cell {
+  text-align: center;
+}
+
+.icon-check {
+  color: #059669; /* verde */
+}
+
+.icon-x {
+  color: #dc2626; /* rosso */
+}
+
+/* Pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.25rem;
+  margin-top: auto;
+}
+
+.page {
+  border: none;
+  background: transparent;
+  color: #1e3a8a;
+  font-size: 0.875rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 0.375rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+
+.page:hover {
+  background: #e0e7ff;
+}
+
+.page:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+
+.page.active {
+  background: #1e3a8a;
+  color: #fff;
+  font-weight: bold;
+}
+
+.dots {
+  padding: 0 0.5rem;
+  color: #6b7280;
+}
+
+.Body_Show tr {
+  border-bottom: 2px solid #22ace3;
+}
+
+/* SPHONE & TABLET*/
+@media (max-width: 1023px){
+  .rightcard-wrapper{
+    padding: 0rem;
+  }
+
+  .right-card{
+    padding: 0;
+  }
+
+  .pagination{
+    margin-bottom: 1em;
+  }
+}
+
+@media (min-width: 1024px){
+  .rightcard-wrapper {
+    background-color: #fff;
+  }
+
+  .right-card {
+    background-color: var(--right-bg);
+    height: 85%;
+  }
+}
+

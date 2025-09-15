@@ -1,0 +1,42 @@
+:root {
+  --footer-bg: #003479;   
+  --footer-text: #ffffff;
+}
+
+.footer {
+  background-color: var(--footer-bg);
+  color: var(--footer-text);
+  padding: 45px 16px;          
+  display: flex;
+  justify-content: center;     
+  align-items: center;
+}
+
+.footer-content {
+  max-width: 1120px;          
+  text-align: center;
+}
+
+.footer-content p {
+  margin: 0;
+  font-size: 15px;           
+  line-height: 1.6;
+  opacity: 0.95;
+  font-family: 'MainFont', sans-serif;
+  font-weight: 400; 
+
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-content p {
+    font-size: 12px;
+    padding: 0 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-content p {
+    font-size: 11px;
+  }
+}

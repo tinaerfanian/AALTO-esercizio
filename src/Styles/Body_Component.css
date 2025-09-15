@@ -1,0 +1,48 @@
+.Body {
+  display: flex;
+  align-items: stretch; 
+  width: 100%;
+  gap: 1em;
+}
+
+/* Desktop */
+@media (min-width: 769px) {
+  .Body {
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 2em;
+  }
+
+  .leftfilter-wrapper {
+    width: 330px;   /* larghezza fissa della colonna sinistra */
+    flex-shrink: 0;
+  }
+
+  .rightcard-wrapper {
+    display: flex;
+    justify-content: center; 
+  }
+
+ 
+}
+
+/* Mobile & Tablet */
+@media (max-width: 768px) {
+  .Body {
+    flex-direction: column;
+  }
+
+  .leftfilter-wrapper,
+  .rightcard-wrapper {
+    width: 100%;
+  }
+
+  .leftfilter-wrapper {
+    margin-bottom: 1rem;
+  }
+
+  .right-card {
+    width: 100%;
+    max-width: none;
+  }
+}
